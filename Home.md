@@ -11,10 +11,10 @@ Things to do
 
 Nice to Have
 --
-*predators
-*multiple hills
-*utilities
-*conflict resolution
-*board manipulation by ants (ant types??)
-*multiple replays
+- predators
+- multiple hills
+- utilities
+- conflict resolution
+- board manipulation by ants (ant types??)
+- multiple replays
 
