@@ -12,13 +12,13 @@ Things to do
 
 Nice to Have
 --
-- global vision still sucks as an option for most AI's, fix that
-- add predators
-- add multiple hill starts
-- refactor code, add utilities classes/packages
-- conflict resolution for moves
-- board manipulation by ants (additional ant types??)
-- vision fix (updateable mid game, much faster)
-- better board generation, more balanced, ability to generate symmetric maps and save maps by seed
-- saved replays/XML
+- Global vision still sucks as an option for most AI's, fix that
+- Add predators
+- Add multiple hill starts
+- Refactor code, add utilities classes/packages
+- Better conflict resolution for moves
+- Board manipulation by ants (additional ant types??)
+- Vision fix (updateable mid game, much faster)
+- Better board generation, more balanced, ability to generate symmetric maps and save maps by seed
+- Saved replays/XML
 
